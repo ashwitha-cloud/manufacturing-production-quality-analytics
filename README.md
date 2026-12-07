@@ -611,5 +611,5 @@ KPIs: inspected, defective and good units, defect rate %. Charts: defects by pro
 
 **Manda Ashwitha**
 GitHub: [ashwitha-cloud](https://github.com/ashwitha-cloud)
-LinkedIn: [a# Manufacturing Production & Quality Analytics
+LinkedIn: [https://www.linkedin.com/in/manda-ashwitha4/]
 
